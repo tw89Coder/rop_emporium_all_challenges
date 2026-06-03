@@ -51,7 +51,7 @@ For example, to setup the **`ret2csu`** challenge environment:
 cd x64/ret2csu/
 
 # 2. Download the official challenge package directly from ROP Emporium
-wget `https://ropemporium.com/binary/ret2csu.zip`
+wget https://ropemporium.com/binary/ret2csu.zip
 
 # 3. Extract the target binary and corresponding shared library
 unzip ret2csu.zip
